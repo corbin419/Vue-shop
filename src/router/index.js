@@ -1,4 +1,4 @@
-import {createRouter, createWebHistory} from 'vue-router';
+import {createRouter, createWebHashHistory} from 'vue-router';
 import HomePage from '@/views/HomeView.vue';
 import checkCartPage from '@/views/checkCart.vue';
 import enterInfoPage from '@/views/enterInfo.vue';
@@ -7,7 +7,7 @@ import payPage from '@/views/payPage.vue';
 import loginPage from '@/views/loginPage.vue';
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
